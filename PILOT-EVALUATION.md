@@ -18,6 +18,10 @@ Select a bounded, authorised workflow with a clear decision owner, representativ
 
 Record exceptions, failures, unavailable evidence and unsuccessful runs alongside successful cases. Set acceptance thresholds with the organisation before evaluation; do not treat illustrative examples as measured savings.
 
+## Evidence and commercial progression
+
+Distinguish problem relevance, solution performance and willingness to pay. Record the reference standard, case count, exceptions and review conditions alongside each result. A successful demonstration alone is not commercial validation. See the [public development direction](ROADMAP.md).
+
 ## Decide whether to proceed
 
 Compare results against the baseline, including setup and review costs. If there is no measurable advantage, or risks remain unresolved, revise the scope or stop. No deployment, integration or performance guarantee is implied by this proposal.
