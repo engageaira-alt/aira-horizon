@@ -10,6 +10,10 @@ No. This public GitHub showcase is documentation, not a document-upload service.
 
 AIRA's policy is that customer content is not used for model training or product development by default. Separate customer-derived research requires explicit, purpose-bound authorisation and appropriate safeguards. This policy does not itself establish a particular provider configuration or technical implementation.
 
+## What about the public Arctic Fox helpdesk?
+
+The public helpdesk is separate from the protected Horizon workspace. Use only public information; do not enter confidential records or personal data. Consult the privacy notice on the official website before use.
+
 ## Does Horizon make decisions for my organisation?
 
 The intended workflow supports investigation, evidence inspection and human decisions. It does not imply autonomous payments, contractual approvals or legal determinations.
