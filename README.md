@@ -8,6 +8,14 @@ Horizon is being developed by AIRA Systems to help organisations address these p
 
 [Explore a practical scenario](DEMONSTRATION.md) · [Research](RESEARCH.md) · [Official website](https://www.aira-ai.com)
 
+## Current commercial focus
+
+Horizon focuses on evidence-based review of document-intensive decisions, particularly financial, legal and compliance cases. The initial workflow is to inspect a dossier, compare records, identify missing or conflicting evidence and support an accountable human decision.
+
+[Official website](https://aira-ai.com/) · [Published whitepapers (NL)](https://aira-ai.com/whitepapers) · [English](https://aira-ai.com/en/whitepapers) · [Deutsch](https://aira-ai.com/de/whitepaper)
+
+The public PO-07 example illustrates the approach using fictional records. It is not a production customer case or proof of general product performance. The separate public Arctic Fox helpdesk provides assistance about AIRA; it is not the protected Horizon workspace.
+
 ## Recognise these problems in your organisation?
 
 | Everyday problem | What it costs or risks | What Horizon is designed to help with |
@@ -69,6 +77,8 @@ AIRA's internal document-processing benchmark used 50,000 unique public PDFs and
 
 ## Working with AIRA
 
+The published pilot offering provides starting points at €2,000, €5,000 and €10,000, subject to agreed scope. The purpose is to test measurable customer value, not to assert established product-market fit.
+
 AIRA focuses on information-intensive workflows for businesses and public-sector organisations. An appropriate pilot would evaluate review effort, reliability, traceability and human control against an agreed baseline.
 
 [Discuss a use case on the official website](https://www.aira-ai.com)
@@ -83,7 +93,7 @@ Horizon is in active development. This repository is a public product and resear
 
 [Showcase scope](SHOWCASE-NOTE.md) · [Responsible disclosure](SECURITY.md)
 
-Updated 13 December 2026.
+Updated 17 December 2026.
 
 ---
 
