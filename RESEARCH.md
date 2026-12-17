@@ -26,6 +26,28 @@ The conversations are research records, not a count of buyers. The literature co
 
 Pilot measures are proposed evaluation criteria, not published customer results.
 
+## AIRA whitepaper — Evidence Before Action
+
+Published 17 December 2026 · Version 1.0 · 20 pages per language.
+
+| Language | Official publication | PDF |
+| --- | --- | --- |
+| Nederlands | [Eerst bewijs, dan beslissen](https://aira-ai.com/whitepapers) | [PDF](https://aira-ai.com/whitepapers/AIRA_Evidence_Before_Action_NL_v1.0.pdf) |
+| English | [Evidence Before Action](https://aira-ai.com/en/whitepapers) | [PDF](https://aira-ai.com/whitepapers/AIRA_Evidence_Before_Action_EN_v1.0.pdf) |
+| Deutsch | [Erst prüfen, dann entscheiden](https://aira-ai.com/de/whitepaper) | [PDF](https://aira-ai.com/whitepapers/AIRA_Evidence_Before_Action_DE_v1.0.pdf) |
+
+The fictional PO-07 case illustrates evidence inspection, relationships between records and the limits of cryptographic integrity checks. A matching hash does not establish approval authority or the correctness of an underlying agreement. The examples are research illustrations, not evidence of an operational Horizon blockchain or independently validated production performance.
+
+### Publication integrity (SHA-256)
+
+```text
+NL d4567b3525383c1b4b52b37541fc1889a2fecfd99ae7c5fe03e92154a461d1e5
+EN 2be18b9863f430018497521d94fecd7717e82d962beaec0e99c321a8e55bc0fd
+DE 16e3368440bf222ab9a8547c64129d9e7ea5d8c17d858aef526b1d17f82e518b
+```
+
+These checksums identify the published PDF versions; they are not digital signatures. The official website remains the publication source. No additional implementation details or license grants are introduced by this index.
+
 ## Selected public reading
 
 The following publications illustrate relevant research areas. They do not evaluate or endorse AIRA.
