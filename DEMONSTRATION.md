@@ -4,6 +4,12 @@
 
 This synthetic scenario illustrates the intended integrated experience. It does not contain customer data, represent a live demo or establish production readiness.
 
+## Current public example: PO-07
+
+The official website and [Evidence Before Action whitepaper](https://aira-ai.com/en/whitepapers) present a fictional case involving an invoice that exceeds the order by €3,000. The example invites the reviewer to examine the relevant records, relationships and approval evidence. A cryptographic integrity check alone cannot establish that a price change was authorised.
+
+The separate example below uses different illustrative amounts; it is not the PO-07 dataset. Neither example establishes production readiness or customer outcomes.
+
 ## A supplier invoice needs review
 
 | Source | Illustrative amount |
