@@ -87,6 +87,8 @@ AIRA focuses on information-intensive workflows for businesses and public-sector
 
 [Public presentation quality standards](PUBLICATION-QUALITY.md)
 
+[Public development direction](ROADMAP.md)
+
 ## Development status and responsible disclosure
 
 Horizon is in active development. This repository is a public product and research overview, not a software distribution, live demo, production release or invitation to upload confidential records. The private implementation, internal decision logic, customer data and credentials are excluded. Customer content is not used for model training or product development by default; any separate customer-derived research use requires explicit, purpose-bound authorisation.
